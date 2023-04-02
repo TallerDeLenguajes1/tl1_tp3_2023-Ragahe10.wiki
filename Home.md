@@ -1,0 +1,18 @@
+# WIKI punto 6
+Una wiki es un sitio web colaborativo en el que los usuarios pueden crear, editar y enlazar páginas web de manera fácil y rápida, sin necesidad de tener conocimientos avanzados en programación. Es una herramienta que permite a los usuarios colaborar en la creación y edición de contenidos de manera sencilla, flexible y rápida.
+
+Las wikis suelen ser utilizadas para documentar proyectos, procesos, procedimientos, guías y cualquier otro tipo de información que sea útil para la comunidad. También se utilizan para la creación de enciclopedias o bibliotecas virtuales, donde los usuarios pueden colaborar en la creación de artículos y contenidos de interés.
+
+La wiki de GitHub es una característica que permite a los usuarios colaborar en la creación y edición de documentación para proyectos alojados en GitHub. Cada repositorio en GitHub tiene una wiki asociada que se puede utilizar para documentar el proyecto, explicar cómo utilizarlo, detallar su funcionalidad, entre otros usos.
+
+Para crear y editar la wiki en GitHub, es necesario tener acceso al repositorio y haber iniciado sesión en GitHub. Una vez dentro del repositorio, hay que hacer clic en la pestaña "Wiki" para acceder a la sección de la wiki. Allí se puede crear una nueva página o editar las existentes, utilizando el formato Markdown para dar formato al contenido.
+
+Además, la wiki de GitHub tiene algunas características adicionales, como la capacidad de agregar enlaces a los problemas y las solicitudes de extracción, lo que facilita la colaboración y la comunicación entre los miembros del equipo. También se puede usar la wiki para alojar documentación generada automáticamente a partir de la documentación del código fuente, lo que permite mantener la documentación actualizada de manera eficiente.
+# Memoria Dinámica y Estática:
+La memoria es el espacio de almacenamiento temporal que un programa utiliza para trabajar con datos. En C, hay dos tipos de memoria: memoria dinámica y memoria estática.
+
+La memoria estática se reserva en tiempo de compilación y se asigna a las variables que se declaran en el código fuente. La memoria estática tiene una duración que es igual a la duración del programa, lo que significa que la memoria se reserva una vez y se libera al final del programa. Las variables estáticas tienen un alcance que está limitado por el bloque en el que se declaran. Las características de la memoria estática son que es fácil de usar y eficiente en términos de velocidad, pero tiene una capacidad limitada y no es adecuada para almacenar grandes cantidades de datos.
+
+Por otro lado, la memoria dinámica se reserva en tiempo de ejecución y se utiliza para almacenar datos que no se conocen de antemano o que pueden cambiar durante la ejecución del programa. La memoria dinámica se asigna utilizando funciones como malloc() y calloc(), y se libera utilizando la función free(). Las características de la memoria dinámica son que es flexible y puede crecer o disminuir según sea necesario, pero es más lenta y requiere más recursos que la memoria estática.
+
+En general, se debe usar memoria estática cuando se sabe de antemano el tamaño de los datos que se van a almacenar y no se espera que cambien durante la ejecución del programa. Por otro lado, se debe usar memoria dinámica cuando se necesita almacenar datos que no se conocen de antemano o que pueden cambiar durante la ejecución del programa. También es útil en situaciones en las que se necesita almacenar grandes cantidades de datos o cuando se quiere conservar la memoria estática para otros usos. Es importante tener en cuenta que la memoria dinámica debe manejarse cuidadosamente para evitar fugas de memoria o errores de acceso a la memoria.
